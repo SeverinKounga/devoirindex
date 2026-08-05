@@ -1,0 +1,206 @@
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma Page Étudiante</title>
+<style>
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #eef7f0;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2 {
+    color: #2e7d32;
+  }
+
+  header {
+    background-color: #2e7d32;
+    padding: 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    color: white;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: yellow;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    padding: 15px;
+  }
+
+  img {
+    max-width: 300px;
+    border: 2px solid #2e7d32;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  ul {
+    margin-left: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+
+  table, th, td {
+    border: 1px solid black;
+  }
+
+  th, td {
+    padding: 8px;
+    text-align: center;
+  }
+
+  th {
+    background-color: #2e7d32;
+    color: white;
+  }
+
+  form input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 200px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+  }
+
+  form button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  form button:hover {
+    background-color: #1b5e20;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Bienvenue sur ma page</h1>
+  <nav>
+    <a href="#presentation">Accueil</a>
+    <a href="#matieres">Mes matières</a>
+    <a href="#emploi">Emploi du temps</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <section id="presentation">
+    <h2>Présentation</h2>
+    <p>Je m'appelle KOUNGA Severin et je suis étudiant en première année dams le pole MPI à l'Université Numérique du Gabon (UNG) de Libreville. Cette page a été réalisée en HTML et CSS pour un exercice de rattrapage.</p>
+    <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?fm=jpg&w=600&q=80" alt="Scientifique en laboratoire">
+  </section>
+
+  <section id="matieres">
+    <h2>Mes matières</h2>
+    <ul>
+      <li>Science physique</li>
+      <li>informatique</li>
+      <li>Mathématiques</li>
+      <li>Statistiques</li>
+      <li>Anglais technique</li>
+    </ul>
+  </section>
+
+  <section id="emploi">
+    <h2>Mon emploi du temps</h2>
+    <table>
+      <tr>
+        <th>Jour</th>
+        <th>Matière</th>
+        <th>Horaire</th>
+      </tr>
+      <tr>
+        <td>Lundi</td>
+        <td>Science physique</td>
+        <td>8h - 10h</td>
+      </tr>
+      <tr>
+        <td>Mardi</td>
+        <td>Mathématiques</td>
+        <td>10h - 12h</td>
+      </tr>
+      <tr>
+        <td>Mercredi</td>
+        <td>informatique</td>
+        <td>10h - 12h</td>
+      </tr>
+      <tr>
+        <td>Jeudi</td>
+        <td>Anglais Technique</td>
+        <td>8h- 10h</td>
+      </tr>
+      <tr>
+        <td>Vendredi</td>
+        <td>Statistiques</td>
+        <td>14h - 16h</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Nom" required>
+      <input type="email" placeholder="E-mail" required>
+      <input type="tel" placeholder="Téléphone" required>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 SEVERIN KOUNGA - UNG Libreville</p>
+</footer>
+
+</body>
+</html>
